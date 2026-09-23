@@ -1,0 +1,1 @@
+nsetick wiki
